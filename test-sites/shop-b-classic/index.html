@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassicMart Outlet — TEST SHOP B (Simulated HTML Form Site)</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 0; background: #ffffff; color: #111; }
+    .notice { background: #111827; color: #fff; padding: 8px 16px; font-family: sans-serif; font-size: 12px; }
+    .container { max-width: 720px; margin: 28px auto; padding: 0 18px; }
+    fieldset { border: 1px solid #888; padding: 18px; margin-top: 20px; }
+    label { display: block; margin-top: 10px; font-weight: bold; font-size: 14px; }
+    input, textarea { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; font-size: 14px; }
+    button { margin-top: 14px; padding: 10px 18px; background: #0b1a5c; color: #fff; border: none; cursor: pointer; font-weight: bold; }
+    .confirmation { margin-top: 14px; padding: 12px; border: 1px solid #0b1a5c; background: #f0f4ff; display: none; }
+  </style>
+</head>
+<body>
+  <div class="notice">TEST SHOP B (Classic Contact Form Simulator) — Hackathon Prototype Demo Site Only</div>
+  <div class="container">
+    <h1>ClassicMart Wholesale Outlet</h1>
+    <p>Discounted appliances & electronics. Contact our sales desk using the inquiry form below.</p>
+    <p><a href="./captcha-blocked.html">Restricted Area (CAPTCHA Test Route)</a></p>
+
+    <form id="contactForm">
+      <fieldset>
+        <legend>Customer Inquiry Form</legend>
+        <label for="buyerName">Your Name</label>
+        <input id="buyerName" name="name" type="text" placeholder="Enter your name" />
+
+        <label for="buyerEmail">Email Address</label>
+        <input id="buyerEmail" name="email" type="email" placeholder="you@example.com" />
+
+        <label for="inquiryMessage">Your Message / Question</label>
+        <textarea id="inquiryMessage" name="message" rows="4" placeholder="Write your inquiry here..." required></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+      </fieldset>
+    </form>
+
+    <div id="confirmationBox" class="confirmation" role="status">
+      Thank you! Sales desk response: Send payment confirmation to demo.shop@okaxis or call +91 9876543210 (TEST INDICATOR).
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("confirmationBox").style.display = "block";
+    });
+  </script>
+</body>
+</html>

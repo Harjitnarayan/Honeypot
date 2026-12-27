@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #0b0f14;
+  --color-navy: #0b1a5c;
+  --color-royal: #2f5bff;
+  --color-lime: #d4f53c;
+  --color-white: #ffffff;
+  --color-danger: #dc2626;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-white);
+    color: var(--color-ink);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .mono-id {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

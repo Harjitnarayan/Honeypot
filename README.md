@@ -1,4 +1,4 @@
-# TN Police Hackathon 2026 — Agentic AI Interactive Honeypot
+# Agentic AI Interactive Honeypot
 
 Interactive honeypot prototype for cybercrime suspect identification and profiling.
 Demo only with test accounts, consenting participants, and our own local test websites.
